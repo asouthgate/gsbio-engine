@@ -3352,7 +3352,7 @@
         "text-size": 12
       },
       "paint": {
-        "text-color": "$palette.water",
+        "text-color": "$palette.label_main",
         "text-halo-color": "$palette.label_halo",
         "text-halo-width": 0
       }
